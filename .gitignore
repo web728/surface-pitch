@@ -1,0 +1,6 @@
+node_modules
+.next
+surfacepitch.db
+surfacepitch.db-*
+.env*
+!.env.example
